@@ -1,0 +1,3 @@
+# Arama motorları ve yapay zekâ asistanları (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended...) siteyi okuyabilir.
+User-agent: *
+Allow: /

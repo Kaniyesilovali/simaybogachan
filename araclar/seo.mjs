@@ -38,7 +38,7 @@ const sayfa = (yol) => {
 const ana = sayfa('index.html'), rehberAna = sayfa('rehber/index.html');
 const projeS = projeler.map(sayfa), rehberS = rehberler.map(sayfa);
 
-const hizmetler = hepsi(ana.html, /<li class="hizmet[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g);
+const hizmetler = hepsi((ana.html.match(/<section id="hizmetler"[\s\S]*?<\/section>/) || [''])[0], /<li class="hizmet[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g);
 const adimlar = hepsi(ana.html, /<li class="adim[\s\S]*?<\/span>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g);
 const eposta = (ana.html.match(/id="eposta"[^>]*href="mailto:([^"]+)"/) || [])[1] || '';
 const gercekEposta = eposta && !/@example\./.test(eposta) ? eposta : '';

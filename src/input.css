@@ -89,18 +89,23 @@
   @media (hover:hover){.hizmet:hover::before{transform:scaleY(1)}.hizmet:hover{color:var(--yazi)}}
 
   /* Rehber yazıları */
-  .rehber-metin{max-width:44rem;font-size:1.125rem;line-height:1.7}
-  .rehber-metin>*+*{margin-top:1.25rem}
-  .rehber-metin h2{--w:115;font-variation-settings:"wdth" var(--w);font-size:clamp(1.6rem,3vw,2.25rem);font-weight:640;line-height:1.12;letter-spacing:-.03em;margin-top:4rem;text-wrap:balance}
-  .rehber-metin h3{font-size:1.25rem;font-weight:640;line-height:1.3;margin-top:2rem}
-  .rehber-metin h3+*{margin-top:.4rem}
+  .rehber-metin{font-size:1.125rem;line-height:1.7}
+  .rehber-metin .govde{max-width:44rem;min-width:0}
+  .rehber-metin .govde>*+*{margin-top:1.25rem}
+  .rehber-metin .govde>h2:first-child{margin-top:0}
+  .rehber-metin .govde>h2{--w:115;font-variation-settings:"wdth" var(--w);font-size:clamp(1.6rem,3vw,2.25rem);font-weight:640;line-height:1.12;letter-spacing:-.03em;margin-top:4rem;text-wrap:balance}
+  .rehber-metin .govde>h3{font-size:1.25rem;font-weight:640;line-height:1.3;margin-top:2rem}
+  .rehber-metin .govde>h3+*{margin-top:.4rem}
   .rehber-metin .kisa{font-size:clamp(1.3rem,2.2vw,1.65rem);font-weight:500;line-height:1.35;letter-spacing:-.015em}
+  @media (min-width:56rem){.rehber-metin .kisa{position:sticky;top:7rem;align-self:start}}
+  @media (max-width:40rem){.rehber-metin svg text{font-size:27px}}
   .rehber-metin ul:not(.kaynaklar){list-style:disc;padding-left:1.25rem}
   .rehber-metin li+li{margin-top:.5rem}
   .rehber-metin a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
   .rehber-metin a:hover{color:var(--color-bordo);text-decoration-thickness:2px}
   .rehber-metin .tablo{overflow-x:auto}
-  .rehber-metin table{width:100%;min-width:34rem;border-collapse:collapse;font-size:1rem;line-height:1.45}
+  .rehber-metin table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+  .rehber-metin table:has(thead th:nth-child(3)){min-width:34rem}
   .rehber-metin :is(th,td){padding:.8rem 1rem .8rem 0;text-align:left;vertical-align:top;border-bottom:1px solid color-mix(in srgb,var(--color-ink) 25%,transparent)}
   .rehber-metin thead th{border-bottom:2px solid var(--color-ink)}
   .rehber-metin figcaption{margin-top:.75rem;font-size:1rem;line-height:1.5}
