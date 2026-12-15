@@ -9,6 +9,7 @@
 <meta property="og:title" content="Yeşil lambrili yatak odası | Simay Boğaçhan">
 <meta property="og:description" content="Yatağın arkasındaki yeşil lambri başlık yerine geçiyor. Gerisi keten, kadife ve eski ahşap.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237A2135'/%3E%3Cpath d='M8 24V12a8 8 0 0 1 16 0v12z' fill='%23E2B54A'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/style.css">
 <script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('js')</script>
 </head>
@@ -30,6 +31,7 @@
   </div>
       <a class="underline-offset-8 hover:underline" href="../index.html#surec">Süreç</a>
       <a class="underline-offset-8 hover:underline" href="../index.html#hizmetler">Hizmetler</a>
+      <a class="underline-offset-8 hover:underline" href="../rehber/index.html">Rehber</a>
       <a class="rounded-full bg-ink px-5 py-2 text-kirec transition-colors hover:bg-bordo" href="../index.html#iletisim">Bana yazın</a>
     </nav>
     <button id="menu-btn" class="-mr-3 px-3 py-3 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Menü</button>
@@ -37,7 +39,7 @@
   <nav id="menu" aria-label="Mobil menü" hidden class="display fixed inset-0 flex-col justify-center gap-6 bg-ink px-5 text-5xl text-kirec [&:not([hidden])]:flex">
     <a href="../index.html#projeler">Projeler</a>
     <div class="alt-liste"><a href="yesil-dolapli-mutfak.html">Yeşil dolaplı mutfak</a><a href="cati-kati-calisma-odasi.html">Çatı katı çalışma odası</a><a href="sari-rafli-magaza.html">Sarı raflı mağaza</a><a href="yesil-lambrili-yatak-odasi.html" aria-current="page">Yeşil lambrili yatak odası</a></div>
-    <a href="../index.html#surec">Süreç</a><a href="../index.html#hizmetler">Hizmetler</a><a class="text-hardal" href="../index.html#iletisim">Bana yazın</a>
+    <a href="../index.html#surec">Süreç</a><a href="../index.html#hizmetler">Hizmetler</a><a href="../rehber/index.html">Rehber</a><a class="text-hardal" href="../index.html#iletisim">Bana yazın</a>
   </nav>
 </header>
 
@@ -47,7 +49,7 @@
      Daha çok fotoğraf için galerideki figure bloğunu kopyalayın. -->
 <section id="ana" class="bg-ink pt-16">
   <div id="ana-gorsel" class="relative bg-siva h-[46svh] overflow-hidden md:h-[80svh]">
-    <img class="foto" src="../img/yesil-lambrili-yatak-odasi/ana.jpg" alt="Yeşil lambrili duvarın önünde beyaz örtülü yatak">
+    <img class="foto" src="../img/yesil-lambrili-yatak-odasi/ana.jpg" alt="Yeşil lambrili duvarın önünde beyaz örtülü yatak" fetchpriority="high">
   </div>
   <div class="mx-auto max-w-[90rem] px-5 py-10 text-kirec md:px-10 md:py-14">
     <h1 class="display text-[clamp(2.2rem,6vw,5.5rem)]">Yeşil lambrili yatak odası</h1>

@@ -1,6 +1,7 @@
 @import "tailwindcss" source(none);
 @source "../index.html";
 @source "../projeler/*.html";
+@source "../rehber/*.html";
 @source "../js/*.js";
 
 @font-face{font-family:"Mona Sans";src:url("../fonts/mona-sans-latin-ext-wdth-normal.woff2") format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0}
@@ -86,6 +87,27 @@
   .hizmet{position:relative;isolation:isolate}
   .hizmet::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--renk);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
   @media (hover:hover){.hizmet:hover::before{transform:scaleY(1)}.hizmet:hover{color:var(--yazi)}}
+
+  /* Rehber yazıları */
+  .rehber-metin{max-width:44rem;font-size:1.125rem;line-height:1.7}
+  .rehber-metin>*+*{margin-top:1.25rem}
+  .rehber-metin h2{--w:115;font-variation-settings:"wdth" var(--w);font-size:clamp(1.6rem,3vw,2.25rem);font-weight:640;line-height:1.12;letter-spacing:-.03em;margin-top:4rem;text-wrap:balance}
+  .rehber-metin h3{font-size:1.25rem;font-weight:640;line-height:1.3;margin-top:2rem}
+  .rehber-metin h3+*{margin-top:.4rem}
+  .rehber-metin .kisa{font-size:clamp(1.3rem,2.2vw,1.65rem);font-weight:500;line-height:1.35;letter-spacing:-.015em}
+  .rehber-metin ul:not(.kaynaklar){list-style:disc;padding-left:1.25rem}
+  .rehber-metin li+li{margin-top:.5rem}
+  .rehber-metin a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+  .rehber-metin a:hover{color:var(--color-bordo);text-decoration-thickness:2px}
+  .rehber-metin .tablo{overflow-x:auto}
+  .rehber-metin table{width:100%;min-width:34rem;border-collapse:collapse;font-size:1rem;line-height:1.45}
+  .rehber-metin :is(th,td){padding:.8rem 1rem .8rem 0;text-align:left;vertical-align:top;border-bottom:1px solid color-mix(in srgb,var(--color-ink) 25%,transparent)}
+  .rehber-metin thead th{border-bottom:2px solid var(--color-ink)}
+  .rehber-metin figcaption{margin-top:.75rem;font-size:1rem;line-height:1.5}
+  .rehber-metin .sss dt{font-size:1.25rem;font-weight:640;line-height:1.3}
+  .rehber-metin .sss dd{margin-top:.4rem}
+  .rehber-metin .sss dd+dt{margin-top:1.75rem}
+  .rehber-metin .kaynaklar{font-size:1rem;line-height:1.5}
 
   /* Alçak ekranda vazodaki dallar metne değmesin */
   @media (max-height:52rem){.dal{display:none}}

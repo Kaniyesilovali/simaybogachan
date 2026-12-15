@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "build": "tailwindcss -i src/input.css -o css/style.css --minify",
-    "dev": "tailwindcss -i src/input.css -o css/style.css --watch"
+    "dev": "tailwindcss -i src/input.css -o css/style.css --watch",
+    "seo": "node araclar/seo.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
