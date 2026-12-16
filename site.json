@@ -1,5 +1,9 @@
 {
   "alanAdi": "",
-  "sehir": "",
-  "sosyal": []
+  "sehir": "Alsancak",
+  "bolge": "Girne",
+  "ulke": "KKTC",
+  "sosyal": [
+    "https://www.instagram.com/theotheritual/"
+  ]
 }

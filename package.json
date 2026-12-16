@@ -1,5 +1,5 @@
 {
-  "name": "simaybogachan",
+  "name": "the-other-ritual",
   "private": true,
   "scripts": {
     "build": "tailwindcss -i src/input.css -o css/style.css --minify",

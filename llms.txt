@@ -1,6 +1,6 @@
-# Simay Boğaçhan
+# The Other Ritual
 
-> İç mimar. Konut, ofis ve kafe için iç mimari proje, mobilya tasarımı ve uygulama takibi.
+> İç mimarlık, Alsancak, Girne, KKTC. Alsancak, Girne’de (KKTC) konut, ofis ve kafe için iç mimari proje, mobilya tasarımı ve uygulama takibi.
 
 ## Hizmetler
 
@@ -19,7 +19,7 @@
 ## Rehber
 
 - [Ev aydınlatması: oda oda ışık seçimi](/rehber/ev-aydinlatmasi.html): Salon, mutfak, yatak odası ve çalışma odası için kaç kelvin ışık seçilmeli, CRI nedir, aydınlatma planı nasıl kurulur.
-- [Ev tadilatı hangi sırayla yapılır?](/rehber/ev-tadilati-sirasi.html): Ev tadilatında iş sırası: plan, izin, söküm, tesisat, yalıtım, karo, boya, dolap ve parke. Hangi işin ruhsat istediği de yazıda.
+- [Ev tadilatı hangi sırayla yapılır?](/rehber/ev-tadilati-sirasi.html): Ev tadilatında iş sırası: plan, izin, söküm, tesisat, yalıtım, karo, boya, dolap ve parke. KKTC’de hangi işin ruhsat istediği de yazıda.
 - [İç mimar ne yapar, ne zaman gerekir?](/rehber/ic-mimar-ne-yapar.html): İç mimarın işi, mimar ve dekoratörden farkı, hangi işte kime gidileceği ve iç mimarlık ücretini belirleyen kalemler.
 - [Mutfak ölçüleri: tezgâh, ada ve geçişler](/rehber/mutfak-olculeri.html): Mutfak tezgâhı yüksekliği, ada çevresinde bırakılacak boşluk, çalışma üçgeni ve evye ile ocak çevresindeki tezgâh payları, santimetre olarak.
 
@@ -31,3 +31,4 @@ Görsel temsili olan projeler sayfalarında "Temsili" olarak işaretlidir; uygul
 - [Sarı raflı mağaza](/projeler/sari-rafli-magaza.html): Temsili. Ham beton bir mekânda tek renk: sarı. Kavisli raf hem ürünü taşıyor hem yolu gösteriyor.
 - [Yeşil dolaplı mutfak](/projeler/yesil-dolapli-mutfak.html): Temsili. Yeşil dolaplar, mermer tezgâh ve ortada ahşap bir ada. Pirinç kulplar yeşili sıcak tutuyor.
 - [Yeşil lambrili yatak odası](/projeler/yesil-lambrili-yatak-odasi.html): Temsili. Yatağın arkasındaki yeşil lambri başlık yerine geçiyor. Gerisi keten, kadife ve eski ahşap.
+- [Zebra dolaplı salon](/projeler/zebra-dolapli-salon.html): Kavisli kadife kanepe, cam tuğla duvar ve zebra desenli bir dolap. Sarkıt lamba hepsini aynı sıcak ışıkta topluyor.

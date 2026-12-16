@@ -55,7 +55,7 @@
   /* Projeler açılır paneli: odalar yukarıdan aşağı sırayla iner */
   #proje-panel{display:none}
   @media (min-width:56rem){
-    #proje-panel{display:grid;grid-template-columns:repeat(4,1fr) .7fr;position:absolute;inset:100% 0 auto;visibility:hidden;transition:visibility 0s .4s}
+    #proje-panel{display:grid;grid-template-columns:repeat(5,1fr) .7fr;position:absolute;inset:100% 0 auto;visibility:hidden;transition:visibility 0s .4s}
     #proje-panel.acik{visibility:visible;transition-delay:0s}
     #proje-panel a{display:flex;flex-direction:column;justify-content:flex-end;gap:.25rem;height:11rem;padding:1.25rem 1.5rem;clip-path:inset(0 0 100% 0);transition:clip-path .4s cubic-bezier(.2,.8,.2,1)}
     #proje-panel.acik a{clip-path:inset(0)}
@@ -63,6 +63,7 @@
     #proje-panel.acik a:nth-child(3){transition-delay:.1s}
     #proje-panel.acik a:nth-child(4){transition-delay:.15s}
     #proje-panel.acik a:nth-child(5){transition-delay:.2s}
+    #proje-panel.acik a:nth-child(6){transition-delay:.25s}
     #proje-panel strong{font-size:1.375rem;line-height:1.15;font-weight:640;text-underline-offset:.2em;text-decoration-thickness:2px}
     #proje-panel a:is(:hover,[aria-current]) strong{text-decoration-line:underline}
     #proje-panel a:focus-visible{outline-offset:-6px;box-shadow:none;outline-color:currentColor}
